@@ -42,10 +42,8 @@ fun main() {
 # 📈 Github Statistic
 
 <div align="center">
-  <a href="https://github.com/reskimulud">
-    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=reskimulud&show_icons=true&include_all_commits=true&theme=algolia&hide_border=true"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=reskimulud&layout=compact&langs_count=8&theme=algolia&hide_border=true"/>
-  </a>
+  <img height="200em" src="https://github-stats-extended.vercel.app/api?username=reskimulud&show_icons=true&include_all_commits=true&hide_border=true&theme=algolia" style="text-decoration: none;" />
+    <img height="200em" src="https://github-stats-extended.vercel.app/api/top-langs?username=reskimulud&layout=compact&langs_count=8&hide_border=true&theme=algolia" style="text-decoration: none;" />
 </div>
 
 <img width="100%" src="https://github-readme-streak-stats.herokuapp.com?user=reskimulud&theme=algolia&date_format=M%20j%5B%2C%20Y%5D&hide_border=true">
