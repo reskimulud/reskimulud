@@ -46,4 +46,4 @@ fun main() {
     <img height="200em" src="https://github-stats-extended.vercel.app/api/top-langs?username=reskimulud&layout=compact&langs_count=8&hide_border=true&theme=algolia" style="text-decoration: none;" />
 </div>
 
-<img width="100%" src="https://github-readme-streak-stats.herokuapp.com?user=reskimulud&theme=algolia&date_format=M%20j%5B%2C%20Y%5D&hide_border=true">
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=reskimulud&theme=algolia&date_format=M%20j%5B%2C%20Y%5D&hide_border=true">
