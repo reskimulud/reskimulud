@@ -4,7 +4,6 @@
 [![wakatime](https://wakatime.com/badge/user/b02a286e-3d0f-4af8-a433-7d562aaf08e9.svg)](https://wakatime.com/@reskimulud)&nbsp;
 ![GitHub stars](https://img.shields.io/github/stars/reskimulud.svg?style=social)&nbsp;
 [![GitHub: reskimulud](https://img.shields.io/github/followers/reskimulud?label=follow&style=social)](https://github.com/reskimulud)
-[![Developer Spotlight 2026-12-21](https://opensourceads.github.io/developer-spotlight/badge/2026-12-21/reskimulud.svg)](https://opensourceads.github.io/developer-spotlight/days/2026-12-21.html)
 
 ## I'm Reski and Still Alive!
 
