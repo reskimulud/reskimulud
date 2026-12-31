@@ -3,7 +3,8 @@
 ![Profile Viewer](https://komarev.com/ghpvc/?username=reskimulud&label=Profile%20views&color=0e75b6&style=flat)&nbsp;
 [![wakatime](https://wakatime.com/badge/user/b02a286e-3d0f-4af8-a433-7d562aaf08e9.svg)](https://wakatime.com/@reskimulud)&nbsp;
 ![GitHub stars](https://img.shields.io/github/stars/reskimulud.svg?style=social)&nbsp;
-[![GitHub: reskimulud](https://img.shields.io/github/followers/reskimulud?label=follow&style=social)](https://github.com/reskimulud)
+[![GitHub: reskimulud](https://img.shields.io/github/followers/reskimulud?label=follow&style=social)](https://github.com/reskimulud)&nbsp;
+[![Gado-gado Hub](https://img.shields.io/badge/Gado--gado%20Hub-reskimulud.github.io-0e75b6?style=flat&logo=githubpages&logoColor=white)](https://reskimulud.github.io)
 
 ## I'm Reski and Still Alive!
 
@@ -16,8 +17,16 @@ It's a slow and steady kind of pace, and that's fine by me. Curious, a bit tired
 - 📱 **Android**, mostly Kotlin
 - 🌐 **Web development**, relearning at a leisurely pace
 - 🤖 **AI agents**, newbie tier (every prompt is a small financial decision)
+- 🥗 **Digital dumping ground:** [reskimulud.github.io](https://reskimulud.github.io) — my "Gado-gado" Hub for random experiments, widgets, and whatever survived the build
 - ☕ **Fuel:** coffee, and whatever the deadline is asking for
 - 📫 **Drop a line:** [reski.mulud@gmail.com](mailto:reski.mulud@gmail.com). Replies arrive at roughly the speed of a Gradle sync, but they do arrive.
+
+<div align="center">
+
+**Curious where all my random stuff ends up?**  
+[![Visit My Gado-gado Hub](https://img.shields.io/badge/🥗%20Visit%20My%20Gado--gado%20Hub-reskimulud.github.io-181717?style=for-the-badge)](https://reskimulud.github.io)
+
+</div>
 
 ```kotlin
 import ai.claude.model.MaximumTier
